@@ -1,0 +1,130 @@
+{
+  "username": "sanskarbandekar06-web",
+  "name": "Sanskar",
+  "role": "Full-Stack Web Developer",
+  "location": "India",
+  "avatar": "profile/avatar.jpg",
+  "currentFocus": "Full-stack developer turning ideas into useful products.",
+  "education": "Pursuing a B.E. in Information Technology at MGM College of Engineering, Mumbai University. Started September 2025; currently in second year.",
+  "about": [
+    {
+      "message": "Pursuing a B.E. in Information Technology at MGM College of Engineering, Mumbai University.",
+      "date": "Sep 2025"
+    },
+    {
+      "message": "Co-founder and core developer building MediMesh India.",
+      "date": ""
+    },
+    {
+      "message": "Built and deployed Coldingrod, a B2B lead generation and client management platform; its 13 automated tests pass.",
+      "date": ""
+    },
+    {
+      "message": "Reached the finalist round at GDG MGMCET TechRush in January 2026.",
+      "date": "Jan 2026"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "shadcn/ui", "icon": "shadcnui" },
+    { "name": "Zustand", "icon": "zustand" },
+    { "name": "Browser Ext", "icon": "browserextension" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Prisma", "icon": "prisma" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "ESLint", "icon": "eslint" },
+    { "name": "Antigravity", "icon": "antigravity" },
+    { "name": "Stitch", "icon": "stitch" }
+  ],
+  "projects": [
+    {
+      "name": "MediMesh India",
+      "repo": "MEDIMESH-INDIA/medimesh-platform",
+      "description": "Healthcare discovery and comparison platform. Co-founded and core-developed. Built provider discovery, hospital portal access, user accounts, data corrections and trust handling, and admin bulk-import operations.",
+      "language": "TypeScript",
+      "visibility": "Private",
+      "status": "Deployed · Active",
+      "tags": ["Next.js 16", "React 19", "Prisma", "Tailwind CSS 4"],
+      "url": "https://github.com/MEDIMESH-INDIA/medimesh-platform"
+    },
+    {
+      "name": "Coldingrod",
+      "repo": "sanskarbandekar06-web/COLDINGROD",
+      "description": "B2B lead generation and client management platform with a companion browser extension. Finds leads, validates contact details, and creates Word lead dossiers. 13 passing tests, 43 page routes, 5 API routes.",
+      "language": "TypeScript",
+      "visibility": "Public",
+      "status": "Deployed",
+      "tags": ["Next.js", "React", "TypeScript", "Supabase", "Zustand"],
+      "url": "https://github.com/sanskarbandekar06-web/COLDINGROD"
+    },
+    {
+      "name": "Dexter",
+      "repo": "sanskarbandekar06-web/Dexter",
+      "description": "Student cognitive performance and productivity companion: daily routines, tasks, journaling, focus tools, AI study support, and readiness insights. Role: deployment and frontend.",
+      "language": "TypeScript",
+      "visibility": "Public",
+      "status": "Deployment & Frontend",
+      "tags": ["React", "TypeScript", "Firebase", "Gemini AI", "Vercel"],
+      "url": "https://github.com/sanskarbandekar06-web/Dexter"
+    },
+    {
+      "name": "TEJAS",
+      "repo": "PATILPARTH1500/TEJAS",
+      "description": "Team project (PATILPARTH1500) for solar flare detection and forecasting using Aditya-L1 SoLEXS/HEL1OS and GOES data. Contributed UI layout, time picker styling, and 3D solar view fixes.",
+      "language": "Python",
+      "visibility": "Public",
+      "status": "Contributor",
+      "tags": ["Python", "Aditya-L1", "GOES", "UI / 3D View"],
+      "url": "https://github.com/PATILPARTH1500/TEJAS"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@sanskarbandekar06-web",
+      "icon": "github",
+      "url": "https://github.com/sanskarbandekar06-web"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "sanskar-bandekar",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/sanskar-bandekar-b427563a8"
+    },
+    {
+      "label": "Email",
+      "handle": "sanskarbandekar06@gmail.com",
+      "icon": "gmail",
+      "url": "mailto:sanskarbandekar06@gmail.com"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "Weston Digital",
+      "icon": "vercel",
+      "url": "https://weston-digital-portfolio.vercel.app/"
+    },
+    {
+      "label": "Phone",
+      "handle": "+91 7030798526",
+      "icon": "phone",
+      "url": "tel:+917030798526"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@sanskar_bandekar_27",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/sanskar_bandekar_27/"
+    }
+  ],
+  "contact": {
+    "instagram": "https://www.instagram.com/sanskar_bandekar_27/",
+    "phone": "+91 7030798526"
+  }
+}
